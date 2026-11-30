@@ -162,7 +162,7 @@ BackgroundList["exiled noble"] = {
 	name : "Exiled Noble",
 	source : ["GMBDB"],
 	skills : ["History", "Persuasion"],
-	gold : 20,
+	gold : 25,
 	equipleft : [
 		["Signet Ring", "", ""]
 	],
