@@ -157,6 +157,74 @@ BackgroundList["blade's guild marshal"] = {
 	toolProfs : ["Smith's Tools"],
 	lifestyle : "modest"
 };
+BackgroundList["exiled noble"] = {
+	regExpSearch : /exiled/i,
+	name : "Exiled Noble",
+	source : ["GMBDB"],
+	skills : ["History", "Persuasion"],
+	gold : 20,
+	equipleft : [
+		["Signet Ring", "", ""]
+	],
+	equipright : [
+		["Fine clothes", "", 3],
+    ["Any gamin set of your choice of your choice", "", 3],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Noble Bearing",
+	trait : [
+		"I maintain a regal bearing and demeanor, even in the roughest of circumstances.",
+		"I use my charm and wit to manipulate others to achieve my goals.",
+		"I am always impeccably dressed, regardless of the situation.",
+		"I harbor a deep resentment towards those who betrayed me.",
+		"I am fiercely protective of my few remaining possessions and titles.",
+		"I am determined to prove my worth and reclaim my honor.",
+		"I use my knowledge of noble politics to outmaneuver my enemies.",
+		"I am generous and kind, hoping to earn the loyalty and respect of others."
+	],
+	ideal : [
+		["Honor",
+			"Honor. I strive to maintain my honor and integrity, even in exile. (Lawful)"
+		],
+		["Revenge",
+			"Revenge. I will make those who wronged me pay for their betrayal. (Chaotic)"
+		],
+		["Survival",
+			"Survival. I do whatever it takes to survive and thrive. (Neutral)"
+		],
+		["Redemption",
+			"Redemption. I seek to atone for past mistakes and earn redemption. (Good)"
+		],
+		["Power",
+			"Power. I aim to regain my former power and more. (Evil)"
+		],
+		["Freedom",
+			"Freedom. I embrace the freedom of the sea and the new life it offers. (Chaotic)"
+		]
+	],
+	bond : [
+		"I carry a token of my noble house, a reminder of my heritage.",
+		"I seek to restore my family’s honor and reclaim our lands and titles.",
+		"I owe my life to a pirate captain who took me in when I was cast out.",
+		"I am driven by a desire to protect those who cannot protect themselves.",
+		"I am searching for the traitor who caused my exile.",
+		"My loyalty lies with my new crew, who have become my family."
+	],
+	flaw : [
+		"I am overly trusting of those who appear noble or refined.",
+		"My pride often leads me into conflict with others.",
+		"I struggle to adapt to the harsh realities of life on the road.",
+		"I have a tendency to underestimate those I consider beneath me.",
+		"I am haunted by the guilt of my past actions.",
+		"My desire for revenge sometimes clouds my judgment."
+	],
+	toolProfs : ["Gaming Set"],
+	lifestyle : "modest"
+};
+BackgroundFeatureList["Noble Bearing"] = {
+	description : "My noble upbringing grants me an air of authority and refinement that can influence others. I can secure an audience with local officials or other nobles. My knowledge of courtly manners and intrigue allows me to navigate complex social situations with ease.",
+	source : [["LoI"]]
+};
 BackgroundList["firefly guard"] = {
 	regExpSearch : /^(?=.*firefly)(?=.*guard).*$/i,
 	name : "Firefly Guard",
