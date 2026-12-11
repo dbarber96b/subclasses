@@ -19,25 +19,26 @@ SourceList["WoN"] = {
 	name : "World of Nevriene",
 	abbreviation : ["WoN"],
 	group : "Third Party",
-	date : "2026/11/27"
+	url : "https://www.gmbinder.com/share/-Mf4WqjU3tb8hObvek2u",
+	date : "2023/10/28"
 };
-BackgroundList["adventureing scholar"] = {
-	regExpSearch : /adventuringscholar/i,
+BackgroundList["adventuring scholar"] = {
+	regExpSearch : /^(?=.*adventuring)(?=.*scholar).*$/i,
 	name : "Adventuring Scholar",
 	source : ["WoN"],
 	skills : ["History", "Investigation"],
 	gold : 5,
 	equipright : [
-		["Common Clothes", "", 3],
+		["Common Clothers", "", 3],
+		["Bottle of Ink", "", 1],
+		["Quill", "", ""],
+		["Blank Journal", "", 1],
 		["Small Knife", "", 1],
-    ["Bottle of Black Ink", "", 1],
-    ["Quill Pen", "", ""],
-    ["Blank Journal", "", 2],
 		["Belt pouch (with coins)", "", 1]
 	],
 	feature : "Historical Perspective",
 	trait : [
-		"Wherever I go, I'm constantly writing down what's going on.",
+		"Wherever I go, I’m constantly writing down what’s going on.",
 		"I never stopped teaching, and now spontaneously just start teaching things to those around me.",
 		"Everyone I meet knows something I don’t, so I want to talk to as many people as I can.",
 		"Even though I know learning more tends to make people unhappy, I keep going on.",
@@ -47,23 +48,23 @@ BackgroundList["adventureing scholar"] = {
 		"I won’t stop until I’ve learned all there is to know."
 	],
 	ideal : [
-		["Unity",
-			"Unity: I am determinded to help everyone overcome the prejudices which have plagued my kin. (Good)"
+		["Revelation",
+			"Revelation: I want to find the true history of the world. (Lawful)"
 		],
-		["Stand Tall",
-			"Stand Tall: The best way to be accepted is to stand where we can be seen and heard, even when they don't want us to. (Chaotic)"
+		["Power",
+			"Power: I can’t advance in the system unless I leave it to show how useful I am. (Lawful)"
 		],
-		["Naivety",
-			"Naivety: I am blind to the definition between races by choice and treat everyone as my equal. (Any)"
+		["Disruption",
+			"Disruption: They system is broken, and I’m going to teach people how to fix it. (Chaotic)"
 		],
-		["Patience",
-			"Patience: The Ashlands may not be popular but we have our place, and will do our part when the time comes. (Lawful)"
+		["Education",
+			"Education: I’m going to teach outside of the classroom to those who need it. (Good)"
 		],
-		["Bigot",
-			"Bigot: I have no problem using outsiders' perception of me as leverage to get what I want. (Evil)"
+		["Growth",
+			"Growth: By leaving the lab, I’m going to learn more about who I am. (Any)"
 		],
-		["Advocate",
-			"Advocate: I have no patience for those who disrespect me or my heritage. (Any)"
+		["Legacy",
+			"Legacy: I can’t write the book I will be remembered for if I don’t have anything new to say. (Any)"
 		]
 	],
 	bond : [
@@ -94,4 +95,565 @@ BackgroundList["adventureing scholar"] = {
 	toolProfs : ["Gaming Set", 1],
  	 languageProfs : [1],
 	lifestyle : "poor"
+};
+BackgroundList["writcatcher marshal"] = {
+	regExpSearch : /writcatcher/i,
+	name : "Writcatcher Marshal",
+	source : ["WoN"],
+	skills : ["Intimidation", "Insight"],
+	gold : 20,
+	equipleft : [
+		["Writcatcher Rank Insignia", "", ""]
+	],
+	equipright : [
+		["Travler's clothes", "", 3],
+    ["Any simple or martial weapon of your choice", "", 3],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Armory Access",
+	trait : [
+		"I broke a contract long ago which I hope doesnt come back to haunt me.",
+		"My combat prowess is only outshined by my dashin good looks.",
+		"My word is my bond.",
+		"Planning the day is the most efficient way to live, I don't like it when there's no structure.",
+		"I like to prepare for any eventuality",
+		"I'm very aware of the cost of things and always look for the best value.",
+		"There isn't a tale of the old heroes that I don't know",
+		"Regardless of my appearance I adore children and always try to entertain them in cities."
+	],
+	ideal : [
+		["Contracted",
+			"Contracted: If you're going to do something, then do it exactly the way you said you would. (Lawful)"
+		],
+		["Honorable",
+			"Honorable: Winning is worth nothing if it is not just and fair. (Good)"
+		],
+		["Iconoclast",
+			"Iconoclast: The gods have no place interfering with the wold of mortal men, I forge my own path. (Chaotic)"
+		],
+		["Dependable",
+			"Dependable: All things that are started must be finished. (Neutral)"
+		],
+		["Fineprint",
+			"Fineprint: Not every agreement is what you assume it to be at first glance. (Any)"
+		],
+		["Loopholes",
+			"Loopholes: There are always ways to cut corners when fulfilling an agreement. (Any)"
+		]
+	],
+	bond : [
+		"I took a job many years ago that was never completed, before I die I will see it done.",
+		"I must make enough money to provide for my estranged family, despite their indifference to me.",
+		"My parents were killed by a mercenary whom I only know the alias of, and I am secretly working to track them down.",
+		"A contract I signed caused me to do terrible things to see it resolved, I must make amends.",
+		"I wish to open my own branch of the Guild one day, and settle down.",
+		"My lover signed a contract that took them far away from me. I long to find them and help them complete it."
+	],
+	flaw : [
+		"I grow combative and unpredictable when I drink.",
+		"My intensity can drive others away.",
+		"I hold grudges and have difficulty forgiving others.",
+		"I enjoy doing things others believe to be impossible.",
+		"I am judgmental, especially of those I deem lazy.",
+		"I work hard, but I play harder."
+	],
+	toolProfs : ["Smith's Tools"],
+	lifestyle : "modest"
+};
+BackgroundList["exiled noble"] = {
+	regExpSearch : /exiled/i,
+	name : "Exiled Noble",
+	source : ["GMBDB"],
+	skills : ["History", "Persuasion"],
+	gold : 25,
+	equipleft : [
+		["Signet Ring", "", ""]
+	],
+	equipright : [
+		["Fine clothes", "", 3],
+    ["Any gamin set of your choice of your choice", "", 3],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Noble Bearing",
+	trait : [
+		"I maintain a regal bearing and demeanor, even in the roughest of circumstances.",
+		"I use my charm and wit to manipulate others to achieve my goals.",
+		"I am always impeccably dressed, regardless of the situation.",
+		"I harbor a deep resentment towards those who betrayed me.",
+		"I am fiercely protective of my few remaining possessions and titles.",
+		"I am determined to prove my worth and reclaim my honor.",
+		"I use my knowledge of noble politics to outmaneuver my enemies.",
+		"I am generous and kind, hoping to earn the loyalty and respect of others."
+	],
+	ideal : [
+		["Honor",
+			"Honor. I strive to maintain my honor and integrity, even in exile. (Lawful)"
+		],
+		["Revenge",
+			"Revenge. I will make those who wronged me pay for their betrayal. (Chaotic)"
+		],
+		["Survival",
+			"Survival. I do whatever it takes to survive and thrive. (Neutral)"
+		],
+		["Redemption",
+			"Redemption. I seek to atone for past mistakes and earn redemption. (Good)"
+		],
+		["Power",
+			"Power. I aim to regain my former power and more. (Evil)"
+		],
+		["Freedom",
+			"Freedom. I embrace the freedom of the sea and the new life it offers. (Chaotic)"
+		]
+	],
+	bond : [
+		"I carry a token of my noble house, a reminder of my heritage.",
+		"I seek to restore my family’s honor and reclaim our lands and titles.",
+		"I owe my life to a pirate captain who took me in when I was cast out.",
+		"I am driven by a desire to protect those who cannot protect themselves.",
+		"I am searching for the traitor who caused my exile.",
+		"My loyalty lies with my new crew, who have become my family."
+	],
+	flaw : [
+		"I am overly trusting of those who appear noble or refined.",
+		"My pride often leads me into conflict with others.",
+		"I struggle to adapt to the harsh realities of life on the road.",
+		"I have a tendency to underestimate those I consider beneath me.",
+		"I am haunted by the guilt of my past actions.",
+		"My desire for revenge sometimes clouds my judgment."
+	],
+	toolProfs : ["Gaming Set"],
+	lifestyle : "modest"
+};
+BackgroundList["firefly guard"] = {
+	regExpSearch : /^(?=.*firefly)(?=.*guard).*$/i,
+	name : "Firefly Guard",
+	source : [["WoN"]],
+	skills : ["Athletics", "Intimidation"],
+	calcChanges : {
+		spellList : [
+			function(spList, spName, spType) {
+				// don't add if this is not a class or a list of spells is already given
+				if (!ClassList[spName] || spList.spells || spList.psionic) return;
+				// if this is an 'extra spell', also test if it uses the class' spell list or not
+				if (spType.indexOf("bonus") !== -1 && (spList.school || !spList["class"] || (spList["class"].indexOf(spName) === -1 && spName !== "fighter"))) return;
+				spList.extraspells = spList.extraspells.concat(["fire bolt", "sacred flame", "guiding bolt", "heroism", "aid", "scorching ray", "beacon of hope", "blinding smite", "death ward", "wall of fire", "flame strike"]);
+			},
+			"My background adds extra spells to the spell list(s) of my spellcasting class(es): Fire Bolt, Sacred Flame, Guiding Bolt, Heroism, Aid, Scorching Ray, Beacon of Hope, Blinding Smite, Death Ward, Wall of Fire, and Flame Strike."
+		]
+	},
+	gold : 5,
+	equipleft : [
+		["Feywild Trinket", "", ""],
+		["Moonflower Blossom", "", ""],
+		["Gaming Set", "", ""]
+	],
+	equipright : [
+		["Common clothes", "", 3],
+		["Firefly Guard insignia", "", ""],
+		["Belt pouch (with coins)", "", 1]
+	],
+	languageProfs : [["Celestial, Elvish, Goblin, or Giant", 1]],
+	toolProfs : [["Gaming set", 1]],
+	feature : "Firefly Barracks",
+	trait : [
+		"I approach every task with the same high degree of precision.",
+		"I am always the first into the fray.",
+		"I bear any injury or indignity with stoic discipline.",
+		"My righteous wrath is easily inflamed by the slightest iniquity.",
+		"My fellow guardsmen are more important to me than my life.",
+		"Dangerous work is best accomplished by a team that knows and trusts each other.",
+		"I treat my weapons, uniform, and insignia with reverence, for they are gifts of the Archfey.",
+		"I pace when standing and fidget incessantly when forced to sit."
+	],
+	ideal : [
+		["Honor", "Honor: A deal is a deal, and I would never break one. (Lawful)"],
+		["Justice", "Justice: Achieving justice requires establishing fair, equitable, and compassionate relationships within a community. (Good)"],
+		["Protection", "Protection: It isn't right for innocents to suffer because of the arrogance of the powerful. (Good)"],
+		["Solidarity", "Solidarity: It is most crucial to act with a single will, marching side by side in perfect accord. (Lawful)"],
+		["Order", "Order: Society functions only if people do their duty and respect the chain of command. (Lawful)"],
+		["Conviction", "Conviction: Anything worth doing is worth doing with your whole heart. (Lawful)"]
+	],
+	bond : [
+		"I would lay down my life for the Archfey.",
+		"I owe my life to the Guard captain who took me in when I was living on the streets.",
+		"My fellow guardsmen are my family.",
+		"I fight for those who cannot fight for themselves.",
+		"I ran with a bandit gang in my youth, and I'm striving to atone for my past misdeeds.",
+		"I do what I can to help out the family of a comrade who died in battle."
+	],
+	flaw : [
+		"I act bravely when I'm in a group, but I'm a coward when I'm alone.",
+		"I see everything in clear-cut black and white.",
+		"I'm just a little fascinated by the ways of the Material Plane.",
+		"I'd rather eat my weapon than admit when I'm wrong.",
+		"I'm slow to trust members of other courts.",
+		"I've been known to turn a blind eye to an old friend, with the help of a modest bribe."
+	],
+	lifestyle : "modest"
+};
+BackgroundFeatureList["Firefly Barracks"] = {
+	description : "I am established in the hierarchy of the Firefly Guard. I can requisition simple equipment for temporary use. I have access to many guard barracks in the Feywild, where I can rest in safety and have access to medics.",
+	source : [["WoN"]]
+};
+BackgroundList["Fugitive"] = {
+	regExpSearch : /fugitive/i,
+	name : "Fugitive",
+	source : ["WoN"],
+	skills : ["Deception", "Stealth"], 
+	gold : 15,	
+	equipright : [
+		["Dark, common clothes with hood", "", 3],
+		["Memento from former life", "", ""],
+		["Belt pouch (with coins)", "", 1],
+	],
+
+	feature : "On The Run",
+	trait : [
+		"I'm always looking over my shoulder. Some call me paranoid, but one can never be too careful.",
+		"I'm slow to trust, and tend to suspect everyone who isn't a trusted ally is secretly plotting against me.",
+		"Everything that could go wrong for me so far has, and I've learned to be prepared for the worst.",
+		"I seldom speak, making my words count when I do. Loose lips sink ships, and I don't want to give anything about myself away to the wrong person.",
+		"I am completely average, or try to be, at least. I find it's the best way to blend in.",
+		"Authority anywhere is not to be trusted; even a guard in the smallest town could be on the lookout just for me.",
+		"I find myself easily startled by loud noises and sudden movements, sometimes scaring others more than myself in reaction.",
+		"I know how to talk my way into or out of the most tense situations."
+	],
+	ideal : [
+		["Revenge",
+			"Revenge. The best kind of justice is that which one can exact themselves. One day, I will have my revenge on those who accused me. (Chaotic)"
+		],
+		["Stoicism",
+			"Stoicism. I would never betray my people, or my ideals. My pursuers have accused me despite this, and they will eventually face justice. (Lawful)"
+		],
+		["Criminality",
+			"Criminality. Whether I'm guilty of my accused crimes or not, I'm a wanted person. There's no harm in succumbing to further criminal urges, right? (Evil)"
+		],
+		["Chaos",
+			"They think I'm a violent fugitive? Oh, I'll show them violent. (Chaotic)"
+		],
+		["Truth",
+			"Truth. Everything anyone has heard of me is lies, fabricated by my pursuers. If I could only show everyone the truth, and prove my innocence, I could be free. (Neutral)"
+		],
+		["Escape",
+			"Escape. If I can't hide, I can run, and if I have to run forever, I will. (Any)"
+		],
+	],
+	bond : [
+		"I had a family and friends once, but I had to either leave them behind or leave them for dead when I went on the run. The guilt still plagues me.",
+		"One day, no matter what it takes, I will prove my innocence, absolve myself of the crime I was framed for, and bring those responsible to justice.",
+		"I know who set me up, who wants me jailed or dead. One day, I will have their head, laws and courts be damned.",
+		"Though the shadows of my past nip at my heels, all I truly want is my old life back.",
+		"People who used I used to love now hate me for what I may or may not have done, and I would do anything to win their affection back.",
+		"I owe someone a great debt for helping me escape my pursuers, and one day, I can only hope to repay it."
+	],
+	flaw : [
+		"I'm used to having to leave people behind, and should the time come where I have to, I likely won't look back.",
+		"My pursuers are of a particular race, order, or group that I tend to harbour resentment to all members of, even if they're not associated with the people I'm running from.",
+		"In times of danger, I prefer to stab first, and ask questions later.",
+		"I've led everyone who'll listen to believe I've been wrongfully accused of a crime, but in actual fact, I am as guilty my pursuers claim I am.",
+		"Instead of facing my problems with confidence, I most often prefer to stick my head in the sand, or run away.",
+		"I'm a particularly distinctive character, and tend to stick out in crowds like a sore thumb at the best of times. "
+	],
+	extra : [
+		"Select a Past Crime",
+		"Framed",
+		"Grand conspiracy",
+		"Wanted: dead or alive",
+		"Criminal at large",
+		"Lone revolutionary",
+		"Debtor"
+	],
+
+	toolProfs : ["Forgery Kit", "Disguise Kit"],
+	
+	languageProfs : [1],
+	lifestyle : "modest"
+};
+BackgroundList["hag raised"] = {
+	regExpSearch : /hag/i,
+	name : "Hag Raised",	source : ["WoN"],
+	skills : ["History", "Nature"],
+	gold : 5,
+	equipright : [
+		["Comoner's clothes", "", 4],
+		["Gnarled Wand", "", ""],
+		["Belt pouch (with coins)", "", 1],
+		],
+	feature : "Granny Always Said",
+	trait : [
+		"I distrust anyone who offers me anything free of charge.",
+		"I am always kind to strangers I meet on the road or in the wild.",
+		"I use attraction and false promises to get what I want.",
+		"Sometimes I forget that not everything is a magical version of the item in question, and struggle to use simple objects because of this.",
+		"I often speak aloud to myself, a throwback to the long stretches I was alone in my youth.",
+		"Sometimes the hag that raised me visits my dreams or whisperes half heard secrets in my ear.",
+		"I rarely speak at all, the hag that raised me was telepathic and so I think things at people and wonder why they ignore me.",
+		"I am full of mis-remembered sayings, and delight in saying them in a grave tone as if I am wise."
+	],
+	ideal : [
+		["Fairy Chaser",
+			"Fairy Chaser: Freedom is anywhere you want to find it, you just have to follow the fairies. (Any)"
+		],
+		["Tough But Fair",
+			"Tough But Fair: A harsh punishment is often needed to ensure people stay on the correct path. (Lawful)"
+		],
+		["Nothing for Free",
+			"Nothing for Free: Everything has a price, even if it is the promise of a favor. (Lawful)"
+		],
+		["In Sheep's Clothing",
+			"In Sheep's Clothing: A pretty face can hid a multitude of sins. [Evil]"
+		],
+		["Taskmaster",
+			"Taskmaster: The best substitute for hard work is getting someone else to do it. (Neutral)"
+		],
+		["Indiscriminate",
+			"Indiscriminate: It doesn't matter how you do it, as long as it gets done. (Chaotic)"
+		]
+	],
+	bond : [
+		"The hag that raised me had a sister she sent me to find, and I promised I would.",
+		"I long to discover who my real parents were, the hag wouldn't say or didn't know.",
+		"The day I left, the hag told me I would kill the one I love the most... I must never succumb to love.",
+		"A magical mishap teleported me away from my home and I long to get back.",
+		"I long to attain the power that the had that raised me possessed, at any price.",
+		"One day I hope to meet the mother of all hags."
+	],
+	flaw : [
+		"Whenever I disappoint someone, I reactively flinch or cower, expecting discipline.",
+		"Old women scare me, and I avoid talking to them if possible.",
+		"I have a warped view of good and evil which sometimes lands me in trouble.",
+		"I criticize any and all food I eat, always stating that it isn't as good as Granny's.",
+		"When something is said to me in a commanding tone, I will often start doing it before realizing I can say no.",
+		"I believe that if I was ever in life threatening danger, the hag would step in and save me. This can make me reckless."
+	],
+	toolProfs : ["Herbalism kit"],
+  	languageProfs : ["Sylvan"],
+	lifestyle : "poor"
+};
+BackgroundList["wall walker"] = {
+	regExpSearch : /^(?=.*wall)(?=.*walker).*$/i,
+	name : "Wall Walker",
+	source : ["WoN"],
+	skills : ["Stealth", "Athletics"],
+	gold : 15,
+		equipright : [
+		["Common clothes", "", 3],
+    ["Found Trinket", ""]
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Hard To Reach",
+	trait : [
+		"I plan every detail before an important undertaking.",
+		"I love getting to hard to reach places whether that be the top of a wall or behind a locked door.",
+		"I tend to be a show-off around new people.",
+		"Despite my feelings towards them, I admire the craftsmanship of any wall or structure that has stood the test of time.",
+		"I prefer to think my way around problems than to face them with brute force.",
+		"The idea of a life beyond the wall fascinated me, and still does every day.",
+		"I boast about being the hide-and-seek champion in my town 5 years in a row.",
+		"I talk about walls so often that I have to be reminded not to do so."
+	],
+	ideal : [
+		["Aim Higher",
+			"Aim Higher: There is no place too unreachable, no goal too far, if you're willing to fail a few times along the way. (Good)"
+		],
+		["Self-Actualisation",
+			"Self-Actualisation: The strongest walls are the ones we build within, we must overcome ourselves before we can overcome any real obstacle. (Any)"
+		],
+		["Boundaries",
+			"Boundaries: Walls are made for a reason, and it is our duty to respect those reasons. (Lawful)"
+		],
+		["Challenge Accepted",
+			"Challenge Accepted: A wall is like any other obstacle, there is always a way to subvert them. (Neutral)"
+		],
+		["Control",
+			"Control: Walls and laws are necessary to control cattle and people. (Evil)"
+		],
+		["Freedom",
+			"Freedom: Walls don't just keep monsters out, the keep people in. I refuse to be confined like that. (Chaotic)"
+		]
+	],
+	bond : [
+		"I will find out what happened to my long-lost relative who went beyond the wall and never returned.",
+		"I will bring back stories of my adventures to the family I left behind.",
+		"I must rebuild part of the wall that collapsed, and I will find the funds to do so by adventuring.",
+		"The trinket I found must have some purpose, I must find someone who knows more about it.",
+		"I am determined to explore the largest building in existance someday.",
+		"Whatever the cost, I must not allow the wall I was raised on to fall, and I am duty bound to answer any call to defend it."
+	],
+	flaw : [
+		"I hate being confined, and become irritable if I'm not allowed to explore.",
+		"I compare every wall I see to the one I grew up on.",
+		"An accident I had once as a child keft me with a severe phobia.",
+		"I'm curious to know what lies behind every locked door.",
+		"Illusionary walls anger me, for a reason unknown to even me.",
+		"I refer to walls by unique names I give them."
+	],
+  extra : [
+		"Select a Connection to the Wall",
+		"Orphan used by the Thieves' Guild",
+		"Child of a City Guard",
+		"Saw a challenge",
+		"Born in the shadow of the Wall"
+	],
+	toolProfs : ["Climber's Kit"],
+	lifestyle : "poor"
+};
+BackgroundList["wyvern hunter"] = {
+	regExpSearch : /^(?=.*wyvern)(?=.*hunter).*$/i,
+	name : "Wyvern Hunter",
+	source : ["WoN"],
+	skills : ["Athletics", "Survival"],
+	gold : 15,
+	equipleft : [
+		["Leather Worker's tools", "", ""],
+		["Draconic Anatomy book", "", ""]
+	],
+	equipright : [
+		["Traveler's clothes", "", 4],
+    ["Barbed Harpoon", "", 4],
+    ["Hunting trap", "", 25],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Dragon Bane",
+	trait : [
+		"I have a disdain for drakes, they are nothing but flying vermin",
+		"I always talk about my clan, for I fear if I do not, they will be forgotten.",
+		"I envy dragons more than anything else, flight is a gift they squander.",
+		"I boast that I've killed an ancient dragon, the truth is I have never even seen one.",
+		"My first memory is the corpse of a dragon, and it has haunted me ever since.",
+		"Whilst I know that metallic dragons are a force for good, I have no issues killing one. A dragon is a dragon.",
+		"I tasted the meat of a dragon long ago, and it has become my preferred meal.",
+		"I have trouble relating to people who have no interest in my profession."
+	],
+	ideal : [
+		["Respect",
+			"Respect: My quarries are part of nature, and do not deserve to be tormented. (Lawful)"
+		],
+		["Opportunist",
+			"Opportunist: The easiest prey to kill is the one that never sees you coming. (Any)"
+		],
+		["Passive",
+			"Passive: A sleeping dragon can be left, there is no good in making more trouble for the world. (Neutral)"
+		],
+		["Might",
+			"Might: I am an apex predator, and no quarry is too great for me. (Any)"
+		],
+		["Patience",
+			"Patience: No great feat was ever accomplished without a solid plan. (Neutral)"
+		],
+		["Brutality",
+			"Brutality: The more horrifying a dragon's death, the better. (Evil)"
+		]
+	],
+	bond : [
+		"I will prove that I am worthy of my title.",
+		"Someday I will find the ancient dragon that destroyed my clan, and it will face retribution.",
+		"I have been sent by my clan to find the first Wyvern Hunter's Harpoon, once weilded by my ancestor.",
+		"I will be the greatest dragon hunter that ever lived.",
+		"My birth caused my clan to lose the trail of a dragon they were hunting. I am honor bound to find it once more.",
+		"There must be more to me than dragons, I must discover my greater purpose."
+	],
+	flaw : [
+		"I harbor resentment towards dragonborn, and immediately assume the worst of them",
+		"I get restless when I know there is a chromatic dragon nearby, and will do everything I can to convince people to kill it.",
+		"I cannot stay in the same place longer than a few days before I feel like I need to move on.",
+		"I assume that everyone sees me as a force to be reckoned with.",
+		"I am always trying to prove to my peers that I am the strongest in some way.",
+		"I speak in draconic, and expect people to understand what I say because it is the language my clan always used."
+	],
+	toolProfs : ["Leather Worker's tools"],
+	languageProfs : ["Draconic"],
+	lifestyle : "comfortable"
+};
+BackgroundList["monastic traveller"] = { // monastic traveller
+	regExpSearch : /^(?=.*monastic)(?=.*traveller).*$/i,
+	name : "Monastic Traveller",
+	source : ["WoN"],
+    skills : ["History", "Perception"],
+		gold : 10,
+	equipleft : [
+		["Choose one set of Artisan's Tools from this list: Calligrapher's Supplies, Cook's Utensils, Painter's Supplies, Herbalism Kit", "1", ""]
+	],
+	equipright : [
+		["Clothes, Traveler's", "1", 4],
+		["Trinket from your Monastery", "1", ""],
+		["Belt pouch (with coins)", "1", 1],
+	],
+	feature : "Monastic Influence",
+	trait : [
+		"The roads are open to me, I follow my feet and enjoy the journey that they take, like water filling a cup.",
+		"Like the gale winds I am direct and fierce, always respectful of those who respect others, but as the winds change I also provoke through sarcasm and jokes.",
+		"I am a peaceful forest lake. I am serene with my thoughts and my tranquility overflows unto those around me.",
+		"I strive for a better me tomorrow, always improving both physically and spiritually through hard work.",
+		"I am one with myself. I strive for balance in all things. I work hard but play just as hard.",
+		"I am shattered. Something has happened that has shaken my beliefs and I will not find peace until I can face what has happened.",
+		"I have never found a problem that a good boot to the head could not cure.",
+		"I am only an extension of my monastery, and only seek the adventures travelling on its behalf brings because the spiritual guidance elude me still..."
+    ],
+    ideal : [
+		["Brotherhood",
+			"Brotherhood: I never feel alone as long as I know my brothers (and/or sisters) are out there. (Any)"
+		],
+		["Pacifist",
+			"Pacifist: My skills are only to be used for defense. I will not kill my opponent unless it is unavoidable. (Good)"
+		],
+		["Respect",
+			"Respect: I will advocate against any sighted injustice, especially those that disrespect the core beliefs of my Monastery (Lawful/Good)"
+		],
+		["Power",
+			"Power: All this training and meditation is just a means to an end. (Evil)"
+		],
+		["Unchained",
+			"Unchained: I am a free spirit, roaming the land and bringing change. (Chaotic)"
+		],
+		["Meditation",
+			"Meditation: In order to understand the world, I must first understand myself. (Any)"
+		],
+    ],
+    bond : [
+		"I have a duty to my order and will stand with them in all things.",
+		"I have received enlightenment but the world is still in darkness. I must bring enlightenment to others.",
+		"My mentor was a fallen monk, who's ideals have twisted my outlook on the temple.",
+		"My mentor was struck down protecting me from a powerful foe, I seek to defeat this foe with my own two hands.",
+		"I strive to bring balance to the land.",
+		"I love my fellow brothers (and/or sisters) at the temple but I can not help but wonder who my parents were or why they brought me to the monastery."
+    ],
+    flaw : [
+		"I am still unable to instill my masters teachings, and I am unable to hold still in the presence of injustice, provocation or disrespect towards me or others.",
+		"I am extremely uncomfortable around (opposite sex, specific race, nobility, etc.) and I find myself stammering, blushing, and loose all my composure.",
+		"I panic in large cities and usually try to avoid them.",
+		"I have no respect for those who do not respect themselves.",
+		"I left my monastery after a bad argument with my master. I am NEVER going back.",
+		"My way of peace and meditation is the only way. Those who travel with me must meditate with me at least once a day or I will refuse to help."
+    ],
+	toolProfs : ["Calligrapher's supplies, Cook's utensils, Painter's supplies, Herbalism kit", 1],
+	languageProfs : [1],
+};
+BackgroundFeatureList["armory access"] = {
+	description : "I have access to the stores of any Blade's Guild armory. Should I require any mundane simple or martial weapon, I can obtain one or two for each memeber of my party. I can also acquire studded leather armor, chain shirts, and chain mail if the armory is well stocked. Should I require any other mundane weapons or armor, I can purchase them for 50% less than their listed price.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["granny always said"] = {
+	description : "The hag that raised me was full of useful knowledge and had an anecdote for every situation, usually based on the whimsical fey creatures she kept the company of. You absorbed much of this information and because of this you usually know what to say to fey creatures to garner their approval, or rile them up.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["hard to reach"] = {
+	description : "Years of climb the wall and getting to places have made me a prodigious climber. As such I have a +2 to all athletics checks to climb. Additionally, if the surface is not smooth, or is man-made, I don't fall any further than 5 feet before I regain my hold.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["dragon bane"] = {
+	description : "When I succeed on a saving throw imposed by a dragon's breath weapon, I take no damgage instead of half damage. Additionally, I have advantage on saving throws ro resist the frightened condition against dragons.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["on the run"] = {
+	description : "You've been running from your past for so long that you've picked up quite a knack for it. When in any town or city, it's easier for you to find places to stay where people won't rat you out. In addition to this, you know to keep an ear to the ground. You're normally the first to hear about it when the people who are pursuing you are present somewhere, or when something newsworthy involving them happens.",
+	source : ["WoN"],
+};
+BackgroundFeatureList["monastic influence"] = {
+    description : "While within the lands where the local monastery has influence, people will tend to be helpful and friendly to the monk and his party. Additionally merchants and locals tend to be more likely to share information.  Gain advantage on persuasion or investigation checks to gather local information as long you maintain good standing with the local monastery.",
+    source : ["WoN"],
+};
+BackgroundFeatureList["noble bearing"] = {
+    description : "My noble upbringing grants me an air of authority and refinement that can influence others. I can secure an audience with local officials or other nobles. My knowledge of courtly manners and intrigue allows me to navigate complex social situations with ease.",
+    source : ["WoN"],
 };
