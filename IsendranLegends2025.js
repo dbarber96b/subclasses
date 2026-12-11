@@ -650,7 +650,7 @@ BackgroundFeatureList["monastic influence"] = {
     description : "While within the lands where the local monastery has influence, people will tend to be helpful and friendly to the monk and his party. Additionally merchants and locals tend to be more likely to share information.  Gain advantage on persuasion or investigation checks to gather local information as long you maintain good standing with the local monastery.",
     source : ["LoI"],
 };
-BackgroundFeatureList["Noble Bearing"] = {
+BackgroundFeatureList["noble bearing"] = {
 	description : "My noble upbringing grants me an air of authority and refinement that can influence others. I can secure an audience with local officials or other nobles. My knowledge of courtly manners and intrigue allows me to navigate complex social situations with ease.",
 	source : ["LoI"]
 };
