@@ -285,10 +285,72 @@ BackgroundList["bohemian"] = {
  	languageProfs : [1],
 	lifestyle : "poor"
 };
+BackgroundList["child of forgotten gods"] = {
+	regExpSearch : /^(?=.*forgotten)(?=.*gods).*$/i,
+	name : "Child of Forgotten Gods",
+	source : ["WoN"],
+	skills : ["Arcana", "Religion"],
+	gold : 10,
+	equipleft : [
+		["Token of forgotten deity", "", ""]
+	],
+	equipright : [
+		["Common clothes", "", 3],
+    	["Vial of sacred oil", "", 3],
+		["Belt pouch (with coins)", "", ""]
+	],
+	feature : "Forgotten Whispers",
+	trait : [
+		"I carry myself with quiet authority, as though divine power flows through me.",
+		"I feel compelled to protect places of worship, no matter the deity.",
+		"I am endlessly curious about ancient myths and forgotten lore.",
+		"I am burdened by a sense of responsibility, as though the fate of something greater rests on me.",
+		"I often seem lost in thought, as though listening to voices no one else can hear.",
+		"I have a melancholy air, mourning the loss of something I cannot name."
+	],
+	ideal : [
+		["Preservation",
+			"Preservation. The stories and legacies of the forgotten must not vanish entirely. (Neutral)"
+		],
+		["Vengeance",
+			"Vengeance. Those who erased the forgotten gods will pay for their arrogance. (Evil)"
+		],
+		["Rebirth",
+			"Rebirth. The forgotten gods deserve a chance to reclaim their place in the world. (Good)"
+		],
+		["Duty",
+			"Duty. I am the last link to their power, and I must serve their will. (Lawful)"
+		],
+		["Freedom",
+			"Freedom. I refuse to be a pawn of ancient powers; my life is my own. (Chaotic)"
+		],
+		["Balancem",
+			"Balance. The gods rise and fall; it is the way of things, and I will find my place within it. (Any)"
+		]
+	],
+	bond : [
+		"I carry a token of my noble house, a reminder of my heritage.",
+		"I seek to restore my family’s honor and reclaim our lands and titles.",
+		"I owe my life to a pirate captain who took me in when I was cast out.",
+		"I am driven by a desire to protect those who cannot protect themselves.",
+		"I am searching for the traitor who caused my exile.",
+		"My loyalty lies with my new crew, who have become my family."
+	],
+	flaw : [
+		"I am overly trusting of those who appear noble or refined.",
+		"My pride often leads me into conflict with others.",
+		"I struggle to adapt to the harsh realities of life on the road.",
+		"I have a tendency to underestimate those I consider beneath me.",
+		"I am haunted by the guilt of my past actions.",
+		"My desire for revenge sometimes clouds my judgment."
+	],
+	toolProfs : ["Gaming Set"],
+	lifestyle : "modest"
+};
 BackgroundList["exiled noble"] = {
 	regExpSearch : /exiled/i,
 	name : "Exiled Noble",
-	source : ["GMBDB"],
+	source : ["WoN"],
 	skills : ["History", "Persuasion"],
 	gold : 25,
 	equipleft : [
