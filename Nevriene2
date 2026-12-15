@@ -222,6 +222,69 @@ BackgroundList["blade's guild marshal"] = {
 	toolProfs : ["Smith's Tools"],
 	lifestyle : "modest"
 };
+BackgroundList["bohemian"] = {
+	regExpSearch : /bohemian/i,
+	name : "Bohemian",
+	source : ["WoN"],
+	skillstxt : "Choose two from Animal Handling, Performance, Sleight of Hand, and Survival",
+	gold : 5,
+	equipright : [
+		["Traveler's Clothes", "", 3],
+		["Costume", "", 3],
+		["Tool, instrument, or gaming set you're proficient in", "", ""],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "A Family in Every Town",
+	trait : [
+		"I do my best to make a good impression wherever I go.",
+		"My days are split between intense periods of activity and relaxation.",
+		"I rarely spend more than a few minutes without singing, telling tales, dancing, or playing.",
+		"I always dedicate some of my time to helping other people—or at least, my companions.",
+		"I easily get along with other people, without necessarily developing attachments.",
+		"Any public space is an opportunity for me to perform and show off my talents.",
+		"Whatever must be done, I am game, no matter the danger.",
+		"It is not a disservice to truth to embellish and enliven it."
+	],
+	ideal : [
+		["Party",
+			"Party. The purpose of life is to enjoy all the pleasures it can offer. (Chaotic)"
+		],
+		["Laxity",
+			"Laxity. Negotiating, avoiding commitments, bending the rules are all fair play. (Chaotic)"
+		],
+		["Curiosity",
+			"Curiosity. My wanderlust is fed by a thirst for knowledge. (Any))"
+		],
+		["Benevolence",
+			"Benevolence. Life is harsh for everyone, and I devote mine to making those of others easier. (Good)"
+		],
+		["Immortality",
+			Immorality. The masses bend to conventions, leaving sharper minds like mine free to exploit them. The weak have it coming. (Evil)"
+		],
+		["Detachment",
+			"Detachment. I keep walking because I do not want to suffer after getting attached to places, rules, people, or the past. (Neutral)"
+		]
+	],
+	bond : [
+		"My people are spread far and wide, but our mutual loyalty is stronger than anything.",
+		"I am the pride of my clan, who trust me to bring them fame and to get rid of the prejudices they are the victims of.",
+		"My beloved made me promise something that goes against my convictions.",
+		"More and more want to catch me. One day, they may well succeed.",
+		"The reason I am still free is because I do small favors for powerful people.",
+		"A member of my family betrayed the clan. I have been tasked with finding them and enacting justice."
+	],
+	flaw : [
+		"I may not look like it, but I find it difficult to respect the opinions of those who share neither my roots nor my path.",
+		"I like to take risks, but more than that, I like to make others take risks.",
+		"I keep making commitments when I should know that I never hold to them.",
+		"Better anything than to lose face.",
+		"I am often told I am thin-skinned and irritable, which infuriates me.",
+		"I always have a hard time believing anyone might want to help me without an ulterior motive."
+	],
+	toolProfs : ["Any tool, instrument, or gaming set", 1],,
+ 	languageProfs : [1],
+	lifestyle : "poor"
+};
 BackgroundList["exiled noble"] = {
 	regExpSearch : /exiled/i,
 	name : "Exiled Noble",
@@ -352,10 +415,6 @@ BackgroundList["firefly guard"] = {
 		"I've been known to turn a blind eye to an old friend, with the help of a modest bribe."
 	],
 	lifestyle : "modest"
-};
-BackgroundFeatureList["Firefly Barracks"] = {
-	description : "I am established in the hierarchy of the Firefly Guard. I can requisition simple equipment for temporary use. I have access to many guard barracks in the Feywild, where I can rest in safety and have access to medics.",
-	source : [["WoN"]]
 };
 BackgroundList["Fugitive"] = {
 	regExpSearch : /fugitive/i,
@@ -688,8 +747,12 @@ BackgroundList["monastic traveller"] = { // monastic traveller
 	toolProfs : ["Calligrapher's supplies, Cook's utensils, Painter's supplies, Herbalism kit", 1],
 	languageProfs : [1],
 };
+BackgroundFeatureList["a family in every town"] = {
+	description : "Whatever the community I am currently in, I can count on the local presence of my own, though as a fringe or grudgingly accepted group. I can always find support from these resourceful and generous people and rely on them to get me out of a pinch.",
+	source : ["WoN"],
+};
 BackgroundFeatureList["armory access"] = {
-	description : "I have access to the stores of any Blade's Guild armory. Should I require any mundane simple or martial weapon, I can obtain one or two for each memeber of my party. I can also acquire studded leather armor, chain shirts, and chain mail if the armory is well stocked. Should I require any other mundane weapons or armor, I can purchase them for 50% less than their listed price.",
+	description : "I have access to the stores of any Guild armory. Should I require any mundane simple or martial weapon, I can obtain one or two for each memeber of my party. I can also acquire studded leather armor, chain shirts, and chain mail if the armory is well stocked. Should I require any other mundane weapons or armor, I can purchase them for 50% less than their listed price.",
 	source : ["WoN"]
 };
 BackgroundFeatureList["granny always said"] = {
@@ -704,6 +767,10 @@ BackgroundFeatureList["dragon bane"] = {
 	description : "When I succeed on a saving throw imposed by a dragon's breath weapon, I take no damgage instead of half damage. Additionally, I have advantage on saving throws ro resist the frightened condition against dragons.",
 	source : ["WoN"]
 };
+BackgroundFeatureList["Firefly Barracks"] = {
+	description : "I am established in the hierarchy of the Firefly Guard. I can requisition simple equipment for temporary use. I have access to many guard barracks in the Feywild, where I can rest in safety and have access to medics.",
+	source : [["WoN"]]
+};
 BackgroundFeatureList["on the run"] = {
 	description : "You've been running from your past for so long that you've picked up quite a knack for it. When in any town or city, it's easier for you to find places to stay where people won't rat you out. In addition to this, you know to keep an ear to the ground. You're normally the first to hear about it when the people who are pursuing you are present somewhere, or when something newsworthy involving them happens.",
 	source : ["WoN"],
@@ -714,6 +781,10 @@ BackgroundFeatureList["monastic influence"] = {
 };
 BackgroundFeatureList["noble bearing"] = {
 	description : "My noble upbringing grants me an air of authority and refinement that can influence others. I can secure an audience with local officials or other nobles. My knowledge of courtly manners and intrigue allows me to navigate complex social situations with ease.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["historical perspective"] = {
+	description : "I've spent many hours working deep in the bowels of the library, reading tombs of forgotten lore. These hours have taught me about the things adventurers often encounter. Once per day, when I would make a skill check to learn about a creature, I can attempt a Intelligence (history) check with advantage instead of the standard check normally performed to learn about the creature.",
 	source : ["WoN"]
 };
 RaceList["dreamtouched"] = { //this code includes contributions by /u/SoilentBrad
