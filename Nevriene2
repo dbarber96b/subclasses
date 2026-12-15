@@ -68,33 +68,24 @@ BackgroundList["adventuring scholar"] = {
 		]
 	],
 	bond : [
-		"I will make my prejudiced parents (or mentor) see reason, and show them the good of the world.",
-		"I must find an ancient artifact that my kin considers sacred.",
-		"I have sworn to find my people a place to exist in the world, alongside those who once thought us lesser.",
-		"I will bring down the people responsible for actively speaking out against my people.",
-		"My lover from a 'normal' society was stolen from me by their family. I hope to find them again one day.",
-		"I must find a way to have the story of my people told, so that if we die, we will not be forgotten."
+		"If I must die to prove the world wrong, then so be it.",
+		"All the things I find belong in a museum.",
+		"If we don’t share what we know, then what we know doesn’t matter.",
+		"No truth should be hidden.",
+		"Those who don’t leave the library are not fit to lead.",
+		"Every child I meet deserves a chance to learn."
 	],
 	flaw : [
-		"I struggle to drop the prejudices I have against non-ashlanders.",
-		"I am clueless as to social customs in the world outside my own.",
-		"Many of my idioms make no sense to non-ashlanders, and as such, I am often misunderstood or cause offense.",
-		"I pretend not to understand the local language in order to avoid interactions I would rather not have.",
-		"I publicly shame those who slight me, no matter their status.",
-		"I have a weakness for the new intoxicants and other pleasures of this land."
+		"I view knowledge as far more valuable than life.",
+		"People who touch my journal can expect to not walk away from the encounter.",
+		"I miss the comforts of the library to the point I think about quitting daily.",
+		"I can’t stand people who won’t adjust their thinking when they receive new data.",
+		"I believe that the uneducated people of the world are the worst thing imaginable.",
+		"It’s far too easy to manipulate me when people appeal to my educational vanity."
 	],
-	extra : [
-		"Select why you left the Ashlands",
-		"Emissary",
-		"Exile",
-		"Fugitive",
-		"Pilgrim",
-		"Scout",
-		"Wanderer"
-	],
-	toolProfs : ["Gaming Set", 1],
- 	 languageProfs : [1],
-	lifestyle : "poor"
+	toolProfs : ["Calligrapher's Supplies", "Cartographer's Tools"],
+ 	languageProfs : [2],
+	lifestyle : "modest"
 };
 BackgroundList["ashlander"] = {
 	regExpSearch : /ashlander/i,
