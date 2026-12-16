@@ -329,6 +329,69 @@ BackgroundList["child of forgotten gods"] = {
 		]
 	],
 	bond : [
+		"A vision showed me a place tied to the forgotten gods; I must find it.",
+		"I carry a relic tied to a lost god’s power, and I feel compelled to protect it.",
+		"My family bears the mark of a forgotten god, and I seek to uncover its meaning.",
+		"A priest of a modern god saved me; I now struggle between loyalty to them and my divine heritage.",
+		"A rival seeks to claim the legacy of the forgotten gods, and I must stop them.",
+		"I seek out others like me, hoping to learn the full truth of my heritage."
+	],
+	flaw : [
+		"I am prone to moments of doubt, wondering if my connection is even real.",
+		"I alienate others with my obsession over ancient myths and forgotten lore.",
+		"I harbor resentment toward modern gods and their followers, which clouds my judgment.",
+		"My visions sometimes overwhelm me, leaving me vulnerable and distracted.",
+		"I feel superior to others because of my connection to the divine.",
+		"I struggle to trust anyone, believing they might exploit my divine heritage."
+	],
+	lifestyle : "modest"
+};
+BackgroundList["condottiere"] = {
+	regExpSearch : /condottiere/i,
+	name : "Condottiere",
+	source : ["WoN"],
+	skills : ["Acrobatics", "Athletics", "Intimidation", 2],
+	gold : 15,
+	equipleft : [
+		["Unique Accessory or piece of clothing", "", ""]
+	],
+	equipright : [
+		["Fine clothes", "", 3],
+    ["Any gamin set of your choice of your choice", "", 3],
+		["Belt pouch (with coins)", "", 1]
+	],
+	feature : "Noble Bearing",
+	trait : [
+		"I maintain a regal bearing and demeanor, even in the roughest of circumstances.",
+		"I use my charm and wit to manipulate others to achieve my goals.",
+		"I am always impeccably dressed, regardless of the situation.",
+		"I harbor a deep resentment towards those who betrayed me.",
+		"I am fiercely protective of my few remaining possessions and titles.",
+		"I am determined to prove my worth and reclaim my honor.",
+		"I use my knowledge of noble politics to outmaneuver my enemies.",
+		"I am generous and kind, hoping to earn the loyalty and respect of others."
+	],
+	ideal : [
+		["Honor",
+			"Honor. I strive to maintain my honor and integrity, even in exile. (Lawful)"
+		],
+		["Revenge",
+			"Revenge. I will make those who wronged me pay for their betrayal. (Chaotic)"
+		],
+		["Survival",
+			"Survival. I do whatever it takes to survive and thrive. (Neutral)"
+		],
+		["Redemption",
+			"Redemption. I seek to atone for past mistakes and earn redemption. (Good)"
+		],
+		["Power",
+			"Power. I aim to regain my former power and more. (Evil)"
+		],
+		["Freedom",
+			"Freedom. I embrace the freedom of the sea and the new life it offers. (Chaotic)"
+		]
+	],
+	bond : [
 		"I carry a token of my noble house, a reminder of my heritage.",
 		"I seek to restore my family’s honor and reclaim our lands and titles.",
 		"I owe my life to a pirate captain who took me in when I was cast out.",
@@ -344,7 +407,7 @@ BackgroundList["child of forgotten gods"] = {
 		"I am haunted by the guilt of my past actions.",
 		"My desire for revenge sometimes clouds my judgment."
 	],
-	toolProfs : ["Gaming Set"],
+	toolProfs : ["Gaming Set", "Vehicles (land)"],
 	lifestyle : "modest"
 };
 BackgroundList["exiled noble"] = {
@@ -817,14 +880,6 @@ BackgroundFeatureList["armory access"] = {
 	description : "I have access to the stores of any Guild armory. Should I require any mundane simple or martial weapon, I can obtain one or two for each memeber of my party. I can also acquire studded leather armor, chain shirts, and chain mail if the armory is well stocked. Should I require any other mundane weapons or armor, I can purchase them for 50% less than their listed price.",
 	source : ["WoN"]
 };
-BackgroundFeatureList["granny always said"] = {
-	description : "The hag that raised me was full of useful knowledge and had an anecdote for every situation, usually based on the whimsical fey creatures she kept the company of. You absorbed much of this information and because of this you usually know what to say to fey creatures to garner their approval, or rile them up.",
-	source : ["WoN"]
-};
-BackgroundFeatureList["hard to reach"] = {
-	description : "Years of climb the wall and getting to places have made me a prodigious climber. As such I have a +2 to all athletics checks to climb. Additionally, if the surface is not smooth, or is man-made, I don't fall any further than 5 feet before I regain my hold.",
-	source : ["WoN"]
-};
 BackgroundFeatureList["dragon bane"] = {
 	description : "When I succeed on a saving throw imposed by a dragon's breath weapon, I take no damgage instead of half damage. Additionally, I have advantage on saving throws ro resist the frightened condition against dragons.",
 	source : ["WoN"]
@@ -833,9 +888,21 @@ BackgroundFeatureList["Firefly Barracks"] = {
 	description : "I am established in the hierarchy of the Firefly Guard. I can requisition simple equipment for temporary use. I have access to many guard barracks in the Feywild, where I can rest in safety and have access to medics.",
 	source : [["WoN"]]
 };
-BackgroundFeatureList["on the run"] = {
-	description : "You've been running from your past for so long that you've picked up quite a knack for it. When in any town or city, it's easier for you to find places to stay where people won't rat you out. In addition to this, you know to keep an ear to the ground. You're normally the first to hear about it when the people who are pursuing you are present somewhere, or when something newsworthy involving them happens.",
-	source : ["WoN"],
+BackgroundFeatureList["forgotten whispers"] = {
+	description : "The gods that linger in my blood or shadow my soul grant me fragments of forgotten wisdom, granting me advantage on Intelligence (Religion) and Wisdom (Insight) ability checks, Additionally, my divine heritage or marking sets me apart from others. Devout individuals may treat me with awe or suspicion, while enemies of the gods might see me as a target.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["granny always said"] = {
+	description : "The hag that raised me was full of useful knowledge and had an anecdote for every situation, usually based on the whimsical fey creatures she kept the company of. You absorbed much of this information and because of this you usually know what to say to fey creatures to garner their approval, or rile them up.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["hard to reach"] = {
+	description : "Years of climb the wall and getting to places have made me a prodigious climber. As such I have a +2 to all athletics checks to climb. Additionally, if the surface is not smooth, or is man-made, I don't fall any further than 5 feet before I regain my hold.",
+	source : ["WoN"]
+};
+BackgroundFeatureList["historical perspective"] = {
+	description : "I've spent many hours working deep in the bowels of the library, reading tombs of forgotten lore. These hours have taught me about the things adventurers often encounter. Once per day, when I would make a skill check to learn about a creature, I can attempt a Intelligence (history) check with advantage instead of the standard check normally performed to learn about the creature.",
+	source : ["WoN"]
 };
 BackgroundFeatureList["monastic influence"] = {
     description : "While within the lands where the local monastery has influence, people will tend to be helpful and friendly to the monk and his party. Additionally merchants and locals tend to be more likely to share information.  Gain advantage on persuasion or investigation checks to gather local information as long you maintain good standing with the local monastery.",
@@ -845,9 +912,9 @@ BackgroundFeatureList["noble bearing"] = {
 	description : "My noble upbringing grants me an air of authority and refinement that can influence others. I can secure an audience with local officials or other nobles. My knowledge of courtly manners and intrigue allows me to navigate complex social situations with ease.",
 	source : ["WoN"]
 };
-BackgroundFeatureList["historical perspective"] = {
-	description : "I've spent many hours working deep in the bowels of the library, reading tombs of forgotten lore. These hours have taught me about the things adventurers often encounter. Once per day, when I would make a skill check to learn about a creature, I can attempt a Intelligence (history) check with advantage instead of the standard check normally performed to learn about the creature.",
-	source : ["WoN"]
+BackgroundFeatureList["on the run"] = {
+	description : "You've been running from your past for so long that you've picked up quite a knack for it. When in any town or city, it's easier for you to find places to stay where people won't rat you out. In addition to this, you know to keep an ear to the ground. You're normally the first to hear about it when the people who are pursuing you are present somewhere, or when something newsworthy involving them happens.",
+	source : ["WoN"],
 };
 RaceList["dreamtouched"] = { //this code includes contributions by /u/SoilentBrad
 	regExpSearch : /dreamtouched/i,
